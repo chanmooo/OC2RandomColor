@@ -6,7 +6,7 @@
 
 ## 功能
 
-- `随机位置`：每局开始时随机打乱最多 4 名玩家的出生/控制位置。
+- `随机位置`：每局开始时随机打乱最多 4 名玩家的出生位置。
 - `随机颜色`：每局开始时随机打乱玩家之间的颜色分配。
 - `随机厨师`：每局开始时为玩家随机分配原版厨师。
 - `隐藏玩家脚下光圈`：隐藏玩家脚下的指示光圈，适合直播时不想暴露自己位置。
@@ -33,12 +33,4 @@
    `Overcooked! 2/BepInEx/plugins/`
 
 4. 启动游戏。
-5. 首次启动后可在 BepInEx 配置文件或 Configuration Manager 中调整功能开关。
-
-## 构建
-
-项目目标框架为 `.NET Framework 3.5`，引用依赖位于 `lib/` 目录。
-
-```powershell
-MSBuild.exe OC2RandomColor.csproj /p:Configuration=Release
-```
+5. 在BepInEx配置调整功能开关。
